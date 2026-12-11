@@ -1,0 +1,4 @@
+# Runtime and test dependencies for OS Concurrency Visualizer
+# Keep minimal so the app installs cleanly on Windows, macOS, and Linux.
+PySide6-Essentials>=6.7.0
+pytest>=8.0.0
